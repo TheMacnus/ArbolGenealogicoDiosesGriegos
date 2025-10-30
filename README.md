@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Árbol Genealógico de los Dioses Griegos
 
 [![Prolog](https://img.shields.io/badge/Prolog-Logic%20Programming-red)](https://www.swi-prolog.org/)
