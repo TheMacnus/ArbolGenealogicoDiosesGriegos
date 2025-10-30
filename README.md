@@ -103,12 +103,6 @@ Todas las operaciones que modifican la base de hechos llaman automáticamente a 
 
 
 ---
-## Notas técnicas y recomendaciones
-
-- Normalización: el proyecto mezcla comparaciones case-insensitive y case-sensitive. Se recomienda usar nombres en minúsculas para consistencia o mejorar la normalización en el código.
-- `exportar_js/0` genera un archivo JS manualmente; para garantizar JSON válido se recomienda refactorizar para usar la serialización JSON nativa (`json_write_dict/3`) y luego escribir `const personajes = <JSON>;`.
-- `mostrar_subarbol/2` no protege contra ciclos; para bases con relaciones inconsistentes podría ser conveniente añadir una lista de visitados (como en `dfs`).
-- Los algoritmos `dijkstra` y `kruskal` están implementados con estructuras simples (listas). Funcionan bien para grafos pequeños, pero no están optimizados para grandes volúmenes de datos.
 
 ---
 
@@ -120,25 +114,5 @@ Copyright (c) 2025 Victor Manuel Rodriguez Uscategui
 
 ---
 
-## Cómo contribuir
 
-- Fork del repositorio, crear una rama con tu cambio, y enviar Pull Request.
-- Sugerencias de mejora:
-  - Normalización y manejo consistente de nombres.
-  - Refinar exportación a JSON/JS.
-  - Añadir tests automáticos en Prolog.
-  - Optimizar Union-Find y cola para Dijkstra si la base crece.
 
----
-
-## Contacto
-
-Si quieres que implemente mejoras (por ejemplo: corregir `exportar_js`, añadir tests o proteger `mostrar_subarbol/2` contra ciclos), dime cuál y lo hago.
-
----
-
-*Generado automáticamente a partir del contenido del proyecto `arbol.pl` y `datos/arbol_guardado.pl`.*
-=======
-# ArbolGenealogicoDiosesGriegos
-Proyecto en Prolog que implementa un árbol genealógico interactivo de la mitología griega. Incluye persistencia, consultas en lenguaje natural simple, recorridos de grafo (DFS/BFS), búsqueda de caminos (Dijkstra), construcción de árbol de expansión mínima (Kruskal) y exportación para visualización web.
->>>>>>> f9a0aead9161308fa0a7f185f0703fcf6f8ea840
